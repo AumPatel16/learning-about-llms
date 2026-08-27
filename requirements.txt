@@ -1,0 +1,13 @@
+# Core — Modules 1, 3, 5
+torch
+numpy
+matplotlib
+
+# Testing
+pytest
+
+# Added in later modules (uncomment when you get there):
+# transformers      # Module 2 — local model logprobs
+# datasets          # Module 2
+# inspect-ai        # Module 4 — reference reading
+# anthropic         # Module 6 — agent loop
