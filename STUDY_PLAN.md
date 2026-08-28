@@ -19,7 +19,7 @@ Building a decoder-only transformer from nothing. No `nn.MultiheadAttention`, no
 `nn.LayerNorm` — if it's a core idea, I implement it.
 
 ### Session 1 · Attention math on paper + repo setup
-- [ ] Set up Python env, create nanoGPT-style repo skeleton
+- [x] Set up Python env, create nanoGPT-style repo skeleton
 - [ ] Hand-derive scaled dot-product attention: `QK^T / sqrt(d_k)`, softmax, weighted `V`
 - [ ] Sketch causal masking on paper for a 4-token toy sequence
 - [ ] Write token embedding lookup layer, print output shape
